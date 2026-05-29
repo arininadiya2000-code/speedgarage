@@ -1,0 +1,58 @@
+/* 1. ATURAN DASAR */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; scroll-behavior: smooth; }
+body { background-color: #121212; color: #ffffff; line-height: 1.6; }
+.container { width: 85%; max-width: 1200px; margin: auto; padding: 60px 0; }
+.title { text-align: center; margin-bottom: 30px; color: #ff4500; }
+
+/* 2. NAVBAR */
+header { background-color: #1e1e1e; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 2px 5px rgba(0,0,0,0.3); }
+header .nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+header ul { display: flex; list-style: none; }
+header ul li { margin-left: 20px; }
+header ul li a { color: white; text-decoration: none; font-weight: bold; }
+header ul li a:hover { color: #ff4500; }
+
+/* 3. HERO */
+.hero { height: 100vh; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1920&auto=format&fit=crop') no-repeat center/cover; display: flex; justify-content: center; align-items: center; text-align: center; }
+.hero h2 { font-size: 3rem; }
+.btn { display: inline-block; background-color: #ff4500; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 20px; }
+
+/* 4. ABOUT & SERVICE */
+.about-content { display: flex; align-items: center; gap: 40px; }
+.about-content img { width: 45%; border-radius: 8px; }
+.about-content .text { width: 55%; }
+.service { background-color: #1e1e1e; }
+.cards { display: flex; justify-content: space-between; gap: 20px; }
+.card { background-color: #121212; padding: 30px; border-radius: 8px; width: 33%; text-align: center; border: 1px solid #333; }
+.card img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 20px; }
+
+/* 5. CONTACT BUTTONS */
+.contact-buttons { display: flex; flex-direction: column; align-items: center; gap: 15px; }
+.btn-contact { display: inline-block; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; width: 250px; text-align: center; transition: 0.3s; }
+.wa { background-color: #25D366; }
+.email { background-color: #ff4500; }
+.btn-contact:hover { opacity: 0.8; transform: scale(1.05); }
+
+/* 6. FOOTER */
+footer { text-align: center; padding: 20px 0; background-color: #0b0b0b; color: #777; }
+
+/* 7. RESPONSIVE */
+@media (max-width: 768px) {
+  .about-content, .cards { flex-direction: column; }
+  .about-content img, .about-content .text, .card { width: 100%; }
+  header .nav { flex-direction: column; }
+}
+
+.card img {
+  display: block;        /* Agar gambar jadi elemen yang rapi */
+  width: 100%;           /* Lebar mengikuti lebar kartu */
+  height: 200px;         /* Tinggi tetap agar seragam */
+  object-fit: cover;     /* Memotong gambar agar pas di kotak (tidak gepeng) */
+  border-radius: 8px;    /* Melengkungkan sudut gambar */
+  margin-bottom: 15px;   /* Jarak dengan teks di bawahnya */
+}
+
+/* Pastikan kartu punya posisi yang benar */
+.card {
+  overflow: hidden;      /* Mencegah gambar keluar dari kotak */
+}
